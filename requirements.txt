@@ -1,0 +1,14 @@
+beautifulsoup4
+dash>=3
+folium
+ipython-sql==0.5.0
+jupyterlab
+matplotlib
+numpy
+pandas
+plotly
+prettytable==3.17.0
+requests
+scikit-learn==1.9.0
+seaborn
+threadpoolctl
