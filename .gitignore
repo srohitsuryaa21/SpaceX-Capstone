@@ -6,3 +6,4 @@ __pycache__/
 *.html
 *.db
 *.png
+!docs/images/*.png
