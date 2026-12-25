@@ -51,7 +51,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m jupyter lab
 ```
 
-On macOS or Linux use `.venv/bin/python` for the last two commands. Run the notebooks in numerical order with the project kernel. The first run needs internet access. Notebook 02 writes `launches_labeled.csv` and notebook 04 writes `dataset_part_3.csv`. Notebook 05 checks the flight order before fitting. SQL can run independently.
+On macOS or Linux use `.venv/bin/python` for the last two commands. Run the notebooks in numerical order with the project kernel. The first run needs internet access. Notebook 02 writes `launches_labeled.csv` and notebook 04 writes `dataset_part_3.csv`. Notebook 05 checks the flight order before fitting. SQL can run independently. After running all five notebooks, use the same Python environment to run `python verify.py` and check the sample sizes, payload bands and model scores against the report.
 
 ## Interactive views
 
@@ -63,7 +63,7 @@ Run each command from the repository root in a separate terminal.
 ```
 
 - **[Folium map](apps/launch_map.py)** — Open `apps/Launch_Map.html`. Zoom into Florida and expand a cluster to inspect individual outcomes. Purple lines show straight-line distances from Kennedy. The script also writes `apps/distances.csv`.
-- **[Plotly Dash](apps/dashboard.py)** — Visit [localhost on port 8050](http://127.0.0.1:8050). All sites shows each site’s share of successful landings. Select Kennedy to change the denominator from 24 successes across all sites to 13 Kennedy flights. The payload slider filters the scatter plot only.
+- **[Plotly Dash](apps/dashboard.py)** — Visit [localhost on port 8050](http://127.0.0.1:8050). The all-sites view shows each site’s share of successful landings. Select Kennedy to change the denominator from 24 successes across all sites to 13 Kennedy flights. The payload slider filters the scatter plot only.
 
 ## Data sources and scope
 
@@ -77,3 +77,4 @@ IBM Skills Network provides distinct extracts for the Applied Data Science Capst
 | [Map](https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBM-DS0321EN-SkillsNetwork/datasets/spacex_launch_geo.csv) and [dashboard](https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBM-DS0321EN-SkillsNetwork/datasets/spacex_launch_dash.csv) | 56 flights with four site labels. The two Cape Canaveral labels refer to the same complex. |
 
 The repository includes executed notebooks. Raw extracts, generated tables, local databases and HTML exports stay on the machine that runs the analysis.
+
