@@ -1,5 +1,7 @@
 # Falcon 9 first-stage landings
 
+**Final report** · [View PDF](reports/falcon-9-landings.pdf) · [Download editable PowerPoint](https://github.com/srohitsuryaa21/SpaceX-Capstone/raw/refs/heads/main/reports/falcon-9-landings.pptx)
+
 **How much does the launch site tell us about a Falcon 9 landing?** In the full sample, Kennedy leads Cape Canaveral by 17.3 percentage points. Compare the years when both sites were active and that lead shrinks to 2.3 points. The comparison changes because Cape Canaveral hosted many of the earliest flights.
 
 [Explore the data](notebooks/04_Exploration.ipynb) · [Review model errors](notebooks/05_Prediction.ipynb) · [Run the apps](#interactive-views) · [Reproduce the analysis](#quick-start)
